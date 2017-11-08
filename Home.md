@@ -1,8 +1,8 @@
 # Introduction
 This extension adds support, especially quality checks, for **XQuery** (XML Query).
 
-# In what situation should you install this extension?X source files.
-When your JEE application makes usage of XQuery and .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java source code. This extension will analyze these XQuery source files.
+# In what situation should you install this extension?
+When your JEE or .NET application makes usage of XQuery and .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will analyze these XQuery source files.
 
 # XQuery versions compatibility
 
@@ -11,14 +11,14 @@ This extension is compatible with following versions of XQuery :
 | XQuery version   | Supported | Comment |
 | -----------------|:---------:|:--------|
 | XQuery 1.0          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
-| XQuery 2.0          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
-| XQuery 3.0          |   ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)  | Not tested : XSLT 3.0: became a W3C Recommendation on 8 June 2017  |
+| XQuery 3.0          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| XQuery 3.1          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
 
 # CAST AIP compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.2.6, and will be also in future versions.
-It relies on Universal Analyzer and Metric Assistant v2 (MAv2).
+It relies on Universal Analyzer and Extension SDK.
 
 # Supported DBMS servers
 
@@ -56,18 +56,15 @@ Analysis will be conducted as follow:
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described above:
-  * Error should be fixed.
+  * Errors should be fixed.
   * Warning messages should be explained or fixed        
-Following Warning is harmless (and expected): you should ignore them         
+Following Warning message is harmless (and expected): you should ignore them         
 > Warning	MODULMSG ; Job execution	An unnamed object of type 'XXXXX' has been detected         
 
 * Check Analysis Unit content
   * Check at least that the number of XQuery Files is equal with the DMT package content (number of .xq files)
   * Check that you have a decent number of XXXX 
 In case of mismatch, there is likely a parsing error.
-- Check that the source code in Deploy folder **has been preprocessed**.
-- Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
-- Adapt the LanguagePattern.xml's regexp if needed.
     
 Sample AU content:
 TOBE
@@ -123,10 +120,10 @@ They are contributing to 3 different Technical Criteria as follow:
 
 # Known issues
 
-- Missing icons for all 3 objects types
+- none reported
 
 
 # Limitations and potential enhancements
 
-- Add links from Java to XQuery.
+- Add links from Java & .NET to XQuery.
 - Add CWE rules related to XQuery injection.
