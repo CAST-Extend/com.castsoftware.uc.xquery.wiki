@@ -33,7 +33,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 Once registered, this extension is integrated to the normal process of a Universal analysis.
 Since it does not bring its own discoverer, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, and select XQuery language as well as root of source files.
 
-Manual AU config TOBE INSERTED
+![Manual AU configuration](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/UA%20XQuery%20AU%20manual%20creation%20in%20CMS.png)
 
 * Edit Dashboard Service
 * Import Assessment Model
@@ -71,7 +71,7 @@ In case of mismatch, there is likely a parsing error.
     
 Sample AU content:
 
-TOBE INSERTED
+![Sample AU content with the 2 object types](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery%20AU%20content.png)
 
 
 # What results can you expect?
@@ -91,7 +91,7 @@ Custom objects will be created in Analysis Service as follow:
 
 ## Sample graphical view in Enlighten
 
-TOBE INSERTED
+![Sample Graphical View](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/EN_GV_XQuery%23001.png)
 
 New quality rules will be visible in CAST Dashboards.
 
