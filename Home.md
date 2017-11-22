@@ -2,7 +2,7 @@
 This extension adds support, especially quality checks, for **XQuery** (XML Query).
 
 # In what situation should you install this extension?
-When your JEE or .NET application makes usage of XQuery and .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will analyze these XQuery source files.
+When your JEE or .NET application makes usage of XQuery and .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will analyze these XQuery source files and perform couple of quality checks.
 
 # XQuery versions compatibility
 
@@ -31,6 +31,9 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 # Configuration instructions
 
 Once registered, this extension is integrated to the normal process of a Universal analysis.
+Since it does not bring its own discoverer, AIA need to **add manually a new Analysis Unit**, for Universal Analyzer, and select XQuery language as well as root of source files.
+
+Manual AU config TOBE INSERTED
 
 * Edit Dashboard Service
 * Import Assessment Model
@@ -62,12 +65,13 @@ Following Warning message is harmless (and expected): you should ignore them
 > Warning	MODULMSG ; Job execution	An unnamed object of type 'XXXXX' has been detected         
 
 * Check Analysis Unit content
-  * Check at least that the number of XQuery Files is equal with the DMT package content (number of .xq files)
-  * Check that you have a decent number of XXXX 
+  * Check at least that the number of XQuery Module is equal with the DMT package content (number of .xq files)
+  * Check that you have a decent number of XQuery Function if you have Library Modules or Main Modules declaring XQuery Functions.
 In case of mismatch, there is likely a parsing error.
     
 Sample AU content:
-TOBE
+
+TOBE INSERTED
 
 
 # What results can you expect?
@@ -77,29 +81,25 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | Custom object type    | 
 | ------------|:----------------------|
-| 12000009    | XQuery File           |
-| 12000006    | bla                   |
-| 12000007    | bla                   |
+| 2106007     | XQuery Module         |
+| 2106008     | XQuery Function       |
 
 ## List of links between custom objects
-| link type       | Caller type  | Callee type   | Comment                                                          | 
-| ----------------|:-------------|:------------- |:-----------------------------------------------------------------|
-| accessLink      | XML file     |  XSL file     |  Handled by UA MM                                                |
-| calllink        | XSL Template |  XSL Template |  Handled by UA MM                                                |
+| link type       | Caller type     | Callee type     | Comment                                                         | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| calllink        | XQuery Function |  XQuery Function |  (Not yet available)                                           |
 
 ## Sample graphical view in Enlighten
-TOBE
+
+TOBE INSERTED
 
 New quality rules will be visible in CAST Dashboards.
 
 ## List of quality rules
 | ID          | Quality Rule name                                                                                       | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
-| 12700010    | Avoid using the operator // near the root (XQuery)                                                      |
-| 12700014    | Avoid using empty content for instructions like xsl:for-each, xsl:if, xsl:when and xsl:otherwise (XSLT) |
-| 12700008    | Set the indent attribute in the output declaration to off when outputting XML or HTML (XSLT)            |
-| 12700004    | Avoid use of very long xpath queries (XQuery)                                                           |
-| 12700012    | Avoid using the operator // in XPath expressions (XQuery)                                               |
+| 2106000    | Avoid using the operator // near the root (XQuery)                                                      |
+| 2106002    | Avoid using the operator // in XPath expressions (XQuery)                                               |
 
 They are contributing to 3 different Technical Criteria as follow:
 
@@ -125,5 +125,8 @@ They are contributing to 3 different Technical Criteria as follow:
 
 # Limitations and potential enhancements
 
-- Add links from Java & .NET to XQuery.
+- Add symbol resolution (manage imports)
+- Create callLink, referLink (for Import statement)...
+- Add links from Java & .NET to XQuery Module when used by Java /.Net code.
+- Add more quality rules
 - Add CWE rules related to XQuery injection.
