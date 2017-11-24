@@ -98,35 +98,40 @@ New quality rules will be visible in CAST Dashboards.
 ## List of quality rules
 | ID          | Quality Rule name                                                                                       | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
-| 2106000    | Avoid using the operator // near the root (XQuery)                                                      |
-| 2106002    | Avoid using the operator // in XPath expressions (XQuery)                                               |
+| 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                               |
+| 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                          |
 
-They are contributing to 3 different Technical Criteria as follow:
+They are contributing to X different Technical Criteria as follow:
 
 ## List of quality rules - per technical criteria
 | 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 12700012    | Avoid using the operator // in XPath expressions (XQuery)                                       |
+| 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                     |
+| 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                |
+
+Other TC (placeholder for future evolutions)
 
 | 61024       | Programming Practices - Structuredness                                                        | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 12700004    | Avoid use of very long XPath queries (XQuery)                                                 |
-| 12700008    | Set the indent attribute in the output declaration to off when outputting XML or HTML (XSLT)  |
+| TBD         | Placeholder for future QR |
+
 
 | 61031       | Complexity - Empty Code                                                                    | 
 | ------------|:-------------------------------------------------------------------------------------------|
-| 12700014    | Avoid using empty content for instructions like xsl:if, xsl:when and xsl:otherwise (XSLT)  |
+| TBD         | Placeholder for future QR |
 
 
 # Known issues
 
-- none reported
+- false negative for QR **XQuery: StrongTypingInFunctionDeclarationCheck (2106002)**, when the **return type** is missing.
+- invalid bookmark for XQuery_Module object in source code viewer (F11 in Enlighten). As a result, source code is displayed in grayed color.
 
 
 # Limitations and potential enhancements
 
 - Add symbol resolution (manage imports)
-- Create callLink, referLink (for Import statement)...
-- Add links from Java & .NET to XQuery Module when used by Java /.Net code.
-- Add more quality rules
+- Create callLink, from XQuery Function to XQuery Function. 
+- Create includeLink (for Import statement)...
+- Create links from Java & .NET to XQuery Module when used by Java /.Net code.
+- Add more quality rules from existing best practices and open source tools
 - Add CWE rules related to XQuery injection.
