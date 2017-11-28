@@ -85,7 +85,7 @@ Custom objects will be created in Analysis Service as follow:
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
 | 2106007     |![Module](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery_Module.ICO) <!-- .element height="10%" width="10%" --> |XQuery Module         |
-| 2106008     |![Function](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery_Function.ICO) <!-- .element height="20%" width="20%" --> |XQuery Function       |
+| 2106008     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery_Function.ICO" alt="Function" width="32" height="32">  |XQuery Function       |
 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
