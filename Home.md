@@ -137,4 +137,4 @@ Other TC (placeholder for future evolutions)
 - Create includeLink (for Import statement)...
 - Create links from Java & .NET to XQuery Module when used by Java /.Net code.
 - Add more quality rules from existing best practices and open source tools
-- Add CWE rules related to XQuery injection.
+- Add CWE rules related to XQuery injection / XPath injection (CWE-91)
