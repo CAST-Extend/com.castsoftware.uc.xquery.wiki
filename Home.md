@@ -127,11 +127,13 @@ Other TC (placeholder for future evolutions)
 # Known issues
 
 - false negative for QR **XQuery: StrongTypingInFunctionDeclarationCheck (2106002)**, when the **return type** is missing.
+it mean that current version only check input parameters, an fail to check return type.
 - invalid bookmark for XQuery_Module object in source code viewer (F11 in Enlighten). As a result, source code is displayed in grayed color.
 
 
 # Limitations and potential enhancements
 
+- Differentiate info and debug log messages. Currently all messages are logged at info level.
 - Add symbol resolution (manage imports)
 - Create callLink, from XQuery Function to XQuery Function. 
 - Create includeLink (for Import statement)...
