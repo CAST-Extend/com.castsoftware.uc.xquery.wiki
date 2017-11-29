@@ -5,7 +5,7 @@ This extension adds support, especially quality checks, for **XQuery** (XML Quer
 When your JEE or .NET application makes usage of XQuery **and** .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will **analyze these XQuery source files** and perform couple of quality checks.
 
 On the other hand, if your Java application uses XQuery API for Java (XQJ) (or similar for .NET), and no external XQuery source files are delivered, then this extension should not be used. Another type of extension would be needed, in order to extract the XQuery statements from the Java code, and apply quality rules to the latter.
-Alson XQJ is used in the context of XML databases, so Transaction identification would be a must in this case, whereas the current extension mostly targets **XML transformation** (XML to XML, or XML to HTML).
+Also, XQJ is used in the context of XML databases, so Transaction identification would be a must in this latter case, whereas the current extension mostly targets **XML transformation** (XML to XML, or XML to HTML) which does not involve link participating to a transaction.
 
 # XQuery versions compatibility
 
