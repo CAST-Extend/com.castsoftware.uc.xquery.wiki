@@ -106,30 +106,28 @@ New quality rules will be visible in CAST Dashboards.
 | ------------|:--------------------------------------------------------------------------------------------------------|
 | 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                               |
 | 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                          |
+| 2106004     | XQuery: XQueryVersionCheck                                                                              |
 
-They are contributing to X different Technical Criteria as follow:
+They are contributing to 2 different Technical Criteria as follow:
 
 ## List of quality rules - per technical criteria
+
 | 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
 | ------------|:----------------------------------------------------------------------------------------------|
 | 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                     |
 | 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                |
 
-Other TC (placeholder for future evolutions)
 
-| 61024       | Programming Practices - Structuredness                                                        | 
+| 61004       | Architecture - OS and Platform Independence                                                   | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| TBD         | Placeholder for future QR |
+| 2106004     | XQuery: XQueryVersionCheck                                                                    |
 
-
-| 61031       | Complexity - Empty Code                                                                    | 
-| ------------|:-------------------------------------------------------------------------------------------|
-| TBD         | Placeholder for future QR |
 
 
 # Known issues
 
 - invalid bookmark for XQuery_Module object in source code viewer (F11 in Enlighten). As a result, source code is displayed in grayed color.
+- invalid bookmark for QR XQuery: XQueryVersionCheck, in Dashboard violation viewer. Only first character is highlighted in red. This occur when the violation is due to missing version declaration. Invalid version have a correct bookmark.
 
 
 # Limitations and potential enhancements
