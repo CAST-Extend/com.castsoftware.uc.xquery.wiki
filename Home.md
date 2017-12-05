@@ -129,8 +129,6 @@ Other TC (placeholder for future evolutions)
 
 # Known issues
 
-- false negative for QR **XQuery: StrongTypingInFunctionDeclarationCheck (2106002)**, when the **return type** is missing.
-it mean that current version only check input parameters, an fail to check return type.
 - invalid bookmark for XQuery_Module object in source code viewer (F11 in Enlighten). As a result, source code is displayed in grayed color.
 
 
@@ -141,5 +139,6 @@ it mean that current version only check input parameters, an fail to check retur
 - Create callLink, from XQuery Function to XQuery Function. 
 - Create includeLink (for Import statement)...
 - Create links from Java & .NET to XQuery Module when used by Java /.Net code.
+- Identify thrid party XQuery libraries and set them external to the application (or provide a config file fr that, so the AIA can exclude at will)
 - Add more quality rules from existing best practices and open source tools
 - Add CWE rules related to XQuery injection / XPath injection (CWE-91)
