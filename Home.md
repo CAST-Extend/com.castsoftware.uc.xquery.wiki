@@ -76,7 +76,7 @@ Following Warning messages is harmful in some case: you should investigate them
 Internal problem.
 
 Following Warning messages are harmful in some case: you should investigate them         
-> Warning	MODULMSG ; Job execution	end of string ''' not found
+> Warning	MODULMSG ; Job execution	end of string ''' not found        
 > Warning	MODULMSG ; Job execution	File skipped : D:\CASTMS\Deploy_826\TC10\XQ\foo.xq
 
 * Check Analysis Unit content
