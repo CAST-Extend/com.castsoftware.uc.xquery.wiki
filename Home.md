@@ -8,7 +8,7 @@ This extension adds support, especially quality checks, for **XQuery** (XML Quer
 When your JEE or .NET application makes usage of XQuery **and** .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will **analyze these XQuery source files** and perform couple of quality checks.
 
 On the other hand, if your Java application uses XQuery API for Java (XQJ) (or similar for .NET), and no external XQuery source files are delivered, then this extension should not be used. Another type of extension would be needed, in order to extract the XQuery statements from the Java code, and apply quality rules to the latter.
-Also, XQJ is used in the context of XML databases, so Transaction identification would be a must in this latter case, whereas the current extension mostly targets **XML transformation** (XML to XML, or XML to HTML) which does not involve link participating to a transaction.
+Also, XQJ is used in the context of XML databases, so Transaction identification would be a must in this latter case, whereas the current extension mostly targets **XML transformation** (XML to XML, or XML to HTML) which usually does not involve link participating to a transaction.
 
 # XQuery versions compatibility
 
@@ -50,15 +50,16 @@ For AIP 8.3.x, this is no more required.
 # Operation instructions
 
 ## Source preparation and analysis configuration instructions
-none. XQuery files will be analyzed where there live.
+none.        
+XQuery files will be analyzed where there live.
 
 
 ## Analysis processing
 
 Analysis will be conducted as follow:       
 * The UA engine will run on the selected source code, and save XQuery objects in the Analysis Service.
-  * This task produces a log file, important to check.            
-* At snapshot time, the framework will computed XQuery quality rules for these object types.       
+  * This task produces a log file, accessible from CMS GUI, and important to check.            
+* At snapshot time, the framework will compute XQuery quality rules for these object types.       
   * This task writes records in mytriplet_local.dss_history table, important to check in case of issue.       
 
 ## Checks to be performed upon analysis
@@ -69,6 +70,14 @@ As for any analysis, the following checks must be performed in order to ensure c
   * Warning messages should be explained or fixed        
 Following Warning message is harmless (and expected): you should ignore them         
 > Warning	MODULMSG ; Job execution	An unnamed object of type 'XXXXX' has been detected         
+
+Following Warning messages is harmful in some case: you should investigate them 
+> Warning	MODULMSG ; Job execution	Extension com.castsoftware.uc.xquery has encountered an issue : 
+Internal problem.
+
+Following Warning messages are harmful in some case: you should investigate them         
+> Warning	MODULMSG ; Job execution	end of string ''' not found
+> Warning	MODULMSG ; Job execution	File skipped : D:\CASTMS\Deploy_826\TC10\XQ\foo.xq
 
 * Check Analysis Unit content
   * Check at least that the number of XQuery Module is equal with the DMT package content (number of .xq files)
@@ -132,11 +141,11 @@ They are contributing to 2 different Technical Criteria as follow:
 
 # Limitations and potential enhancements
 
-- Differentiate info and debug log messages. Currently all messages are logged at info level.
+- Better differentiation between info and debug log messages.
 - Add symbol resolution (manage imports)
 - Create callLink, from XQuery Function to XQuery Function. 
 - Create includeLink (for Import statement)...
 - Create links from Java & .NET to XQuery Module when used by Java /.Net code.
-- Identify thrid party XQuery libraries and set them external to the application (or provide a config file fr that, so the AIA can exclude at will)
+- Identify thrid party XQuery libraries and set them external to the application (or provide a config file for that, so the AIA can exclude them at will)
 - Add more quality rules from existing best practices and open source tools
 - Add CWE rules related to XQuery injection / XPath injection (CWE-91)
