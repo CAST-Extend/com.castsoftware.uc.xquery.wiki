@@ -179,6 +179,6 @@ They are contributing to 2 different Technical Criteria as follow:
 - Create callLink, from XQuery Function to XQuery Function. 
 - Create includeLink (for Import statement)...
 - Create links from Java & .NET to XQuery Module when used by Java /.Net code.
-- Identify thrid party XQuery libraries and set them external to the application (or provide a config file for that, so the AIA can exclude them at will)
+- Identify third party XQuery libraries and set them external to the application (or provide a config file for that, so the AIA can exclude them at will)
 - Add more quality rules from existing best practices and open source tools
 - Add CWE rules related to XQuery injection / XPath injection (CWE-91)
