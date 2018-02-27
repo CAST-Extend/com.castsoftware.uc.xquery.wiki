@@ -2,9 +2,9 @@
 The extension is published under GNU LGPL v3 open source license
 
 # Table of content
-- [Introduction](#introduction)
-- [In what situation should you install this extension?](#situation)
-- [XQuery versions compatibility](#compatibility)
+1. [Introduction](#introduction)
+1. [In what situation should you install this extension?](#situation)
+1. [XQuery versions compatibility](#compatibility)
 - [CAST AIP versions compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
