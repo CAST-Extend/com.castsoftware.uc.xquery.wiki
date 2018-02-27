@@ -1,11 +1,15 @@
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
-[TOC]
+# Table of content
+- [Introduction](#id-Introduction)
+- [In what situation should you install this extension?](#id-situation)
 
+<div id='id-Introduction'/>
 # Introduction
 This extension adds support, especially quality checks, for **XQuery** (XML Query).
 
+<div id='id-situation'/>
 # In what situation should you install this extension?
 When your JEE or .NET application makes usage of XQuery **and** .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will **analyze these XQuery source files** and perform couple of quality checks.
 
