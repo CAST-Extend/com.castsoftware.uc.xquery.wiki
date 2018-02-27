@@ -4,6 +4,14 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
+- [XQuery versions compatibility](#compatibility)
+- [CAST AIP versions compatibility](#AIPcompatibility)
+- [Supported DBMS servers](#SupportedDBMS)
+- [Configuration instructions](#Configuration)
+- [Operation instructions](#Operation)
+- [What results can you expect?](#expect)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#Limitations)
 
 <a name="introduction"></a>
 # Introduction 
@@ -16,6 +24,7 @@ When your JEE or .NET application makes usage of XQuery **and** .xq, xql, .xqm, 
 On the other hand, if your Java application uses XQuery API for Java (XQJ) (or similar for .NET), and no external XQuery source files are delivered, then this extension should not be used. Another type of extension would be needed, in order to extract the XQuery statements from the Java code, and apply quality rules to the latter.
 Also, XQJ is used in the context of XML databases, so Transaction identification would be a must in this latter case, whereas the current extension mostly targets **XML transformation** (XML to XML, or XML to HTML) which usually does not involve link participating to a transaction.
 
+<a name="compatibility"></a>
 # XQuery versions compatibility
 
 This extension is compatible with following versions of XQuery :
@@ -26,12 +35,13 @@ This extension is compatible with following versions of XQuery :
 | XQuery 3.0          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 | XQuery 3.1          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
-
-# CAST AIP compatibility
+<a name="AIPcompatibility"></a>
+# CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.2.6, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
+<a name="SupportedDBMS"></a>
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
@@ -40,6 +50,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
+<a name="Configuration"></a>
 # Configuration instructions
 
 Once registered, this extension is integrated to the normal process of a Universal analysis.
@@ -53,6 +64,7 @@ Since it does not bring its own discoverer, AIA need to **add manually a new Ana
 If installed on a fresh triplet, a unique **Import Assessment Model** is sufficient (AIP 8.2.x).        
 For AIP 8.3.x, this is no more required.
 
+<a name="Operation"></a>
 # Operation instructions
 
 ## Source preparation and analysis configuration instructions
@@ -94,7 +106,7 @@ Sample AU content:
 
 ![Sample AU content with the 2 object types](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery%20AU%20content.png)
 
-
+<a name="expect"></a>
 # What results can you expect?
 
 Custom objects will be created in Analysis Service as follow:
@@ -138,13 +150,13 @@ They are contributing to 2 different Technical Criteria as follow:
 | 2106004     | XQuery: XQueryVersionCheck                                                                    |
 
 
-
+<a name="KnownIssues"></a>
 # Known issues
 
 - invalid bookmark for XQuery_Module object in source code viewer (F11 in Enlighten). As a result, source code is displayed in grayed color.
 - invalid bookmark for QR XQuery: XQueryVersionCheck, in Dashboard violation viewer. Only first character is highlighted in red. This occur when the violation is due to missing version declaration. Invalid version have a correct bookmark.
 
-
+<a name="Limitations"></a>
 # Limitations and potential enhancements
 
 - Better differentiation between info and debug log messages.
