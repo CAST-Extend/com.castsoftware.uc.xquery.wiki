@@ -2,15 +2,14 @@
 The extension is published under GNU LGPL v3 open source license
 
 # Table of content
-- [Introduction](#id-Introduction)
-- [In what situation should you install this extension?](#id-situation)
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
 
-<div id='id-Introduction'/>
-# Introduction
+# Introduction <a name="introduction"></a>
 This extension adds support, especially quality checks, for **XQuery** (XML Query).
 
-<div id='id-situation'/>
-# In what situation should you install this extension?
+
+# In what situation should you install this extension? <a name="situation"></a>
 When your JEE or .NET application makes usage of XQuery **and** .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will **analyze these XQuery source files** and perform couple of quality checks.
 
 On the other hand, if your Java application uses XQuery API for Java (XQJ) (or similar for .NET), and no external XQuery source files are delivered, then this extension should not be used. Another type of extension would be needed, in order to extract the XQuery statements from the Java code, and apply quality rules to the latter.
