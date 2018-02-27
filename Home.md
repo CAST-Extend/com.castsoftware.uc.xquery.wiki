@@ -2,13 +2,14 @@
 The extension is published under GNU LGPL v3 open source license
 
 # Table of content
-1. [Introduction](#introduction)
-1. [In what situation should you install this extension?](#situation)
-1. [XQuery versions compatibility](#compatibility)
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [XQuery versions compatibility](#compatibility)
 - [CAST AIP versions compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
 - [What results can you expect?](#expect)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
@@ -67,6 +68,7 @@ For AIP 8.3.x, this is no more required.
 <a name="Operation"></a>
 # Operation instructions
 
+<a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 none.        
 XQuery files will be analyzed where there live.
