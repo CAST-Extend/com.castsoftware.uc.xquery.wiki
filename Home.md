@@ -10,7 +10,14 @@ The extension is published under GNU LGPL v3 open source license
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)
    - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#Analysis)
+   - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
+   - [List of custom objects](#objects)
+   - [List of links between custom objects](#links)
+   - [Sample graphical view in Enlighten](#graphical)
+   - [List of quality rules](#rules)
+   - [List of quality rules - per technical criteria](#rulespertc)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 
@@ -73,7 +80,7 @@ For AIP 8.3.x, this is no more required.
 none.        
 XQuery files will be analyzed where there live.
 
-
+<a name="Analysis"></a>
 ## Analysis processing
 
 Analysis will be conducted as follow:       
@@ -82,6 +89,7 @@ Analysis will be conducted as follow:
 * At snapshot time, the framework will compute XQuery quality rules for these object types.       
   * This task writes records in mytriplet_local.dss_history table, important to check in case of issue.       
 
+<a name="Checks"></a>
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
@@ -113,23 +121,27 @@ Sample AU content:
 
 Custom objects will be created in Analysis Service as follow:
 
+<a name="objects"></a>
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
 | 2106007     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery_Module.ICO" alt="Module" width="32" height="32"> |XQuery Module         |
 | 2106008     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery_Function.ICO" alt="Function" width="32" height="32">  |XQuery Function       |
 
+<a name="links"></a>
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | calllink        | XQuery Function |  XQuery Function |  (Not yet available)                                           |
 
+<a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
 ![Sample Graphical View](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/EN_GV_XQuery%23001.png)
 
 New quality rules will be visible in CAST Dashboards.
 
+<a name="rules"></a>
 ## List of quality rules
 | ID          | Quality Rule name                                                                                       | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
@@ -139,6 +151,7 @@ New quality rules will be visible in CAST Dashboards.
 
 They are contributing to 2 different Technical Criteria as follow:
 
+<a name="rulespertc"></a>
 ## List of quality rules - per technical criteria
 
 | 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
