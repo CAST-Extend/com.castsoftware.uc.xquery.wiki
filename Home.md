@@ -20,6 +20,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of quality rules - per technical criteria](#rulespertc)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#ReleaseNotes)
 
 <a name="introduction"></a>
 # Introduction 
@@ -182,3 +183,18 @@ They are contributing to 2 different Technical Criteria as follow:
 - Identify third party XQuery libraries and set them external to the application (or provide a config file for that, so the AIA can exclude them at will)
 - Add more quality rules from existing best practices and open source tools
 - Add CWE rules related to XQuery injection / XPath injection (CWE-91)
+
+<a name="ReleaseNotes"></a>
+# Extension versions Release Notes
+
+## Version 1.0.4
+Initial public version. Package initialization. Not for use.
+
+## Version 1.2.0
+More tests and more fixes.    
+
+## Version 1.2.1
+Important fix : List of XQuery file extensions dynamically fetched thanks to get_ua_options() API    
+
+## Version 2.0.0
+Support of AEP computation.    
