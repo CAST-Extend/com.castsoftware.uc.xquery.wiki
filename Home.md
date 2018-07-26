@@ -24,11 +24,12 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension adds support, especially quality checks, for **XQuery** (XML Query).
+This extension adds support, especially quality checks and AEP computation, for **XQuery** (XML Query).    
+Impact analysis is not supported.     
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE or .NET application makes usage of XQuery **and** .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will **analyze these XQuery source files** and perform couple of quality checks.
+When your JEE or .NET application makes usage of XQuery **and** .xq, xql, .xqm, .xqy or .xquery files are delivered along with Java or .NET source code. This extension will **analyze these XQuery source files** and perform couple of quality checks, and allow AEP computation for you Java / XQuery application.    
 
 On the other hand, if your Java application uses XQuery API for Java (XQJ) (or similar for .NET), and no external XQuery source files are delivered, then this extension should not be used. Another type of extension would be needed, in order to extract the XQuery statements from the Java code, and apply quality rules to the latter.
 Also, XQJ is used in the context of XML databases, so Transaction identification would be a must in this latter case, whereas the current extension mostly targets **XML transformation** (XML to XML, or XML to HTML) which usually does not involve link participating to a transaction.
@@ -47,7 +48,7 @@ This extension is compatible with following versions of XQuery :
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 7.3.6 to 8.2.6, and will be also in future versions.
+This extension is compatible with all AIP versions from 7.3.6 to 8.2.12, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
 <a name="SupportedDBMS"></a>
@@ -197,4 +198,17 @@ More tests and more fixes.
 Important fix : List of XQuery file extensions dynamically fetched thanks to get_ua_options() API    
 
 ## Version 2.0.0
-Support of AEP computation.    
+Support of AEP computation:
+Following properties are computed and set for XQuery_Module objects:    
+* checksum.CodeOnlyChecksum
+* metric.CodeLinesCount
+* CAST_MetricAssistant_Metric_cyclomaticComplexity.cyclomatic (Cyclomatic Complexity)
+* CAST_MetricAssistant_Metric_rawSQLComplexity.rawSQLComplexity (Raw SQL Complexity)    
+
+Following distributions are computed and set for XQuery_Module objects:    
+* Size Distribution   (<metric id="65105")
+* Coupling Distribution (<metric id="65350")
+* Cyclomatic Complexity Distribution (<metric id="65501")
+
+## Version 2.0.1
+* Added COST_CONFIG data package (.pck) for XQuery technology.    
