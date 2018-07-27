@@ -212,3 +212,6 @@ Following distributions are computed and set for XQuery_Module objects:
 
 ## Version 2.0.1
 * Added COST_CONFIG data package (.pck) for XQuery technology.    
+
+## Version 2.0.2
+* Clean the code and enhance the logging.    
