@@ -170,7 +170,6 @@ They are contributing to 2 different Technical Criteria as follow:
 <a name="KnownIssues"></a>
 # Known issues
 
-- invalid bookmark for XQuery_Module object in source code viewer (F11 in Enlighten). As a result, source code is displayed in grayed color.
 - invalid bookmark for QR XQuery: XQueryVersionCheck, in Dashboard violation viewer. Only first character is highlighted in red. This occur when the violation is due to missing version declaration. Invalid version have a correct bookmark.
 
 <a name="Limitations"></a>
@@ -184,6 +183,8 @@ They are contributing to 2 different Technical Criteria as follow:
 - Identify third party XQuery libraries and set them external to the application (or provide a config file for that, so the AIA can exclude them at will)
 - Add more quality rules from existing best practices and open source tools
 - Add CWE rules related to XQuery injection / XPath injection (CWE-91)
+- Compute metric.BodyCommentLinesCount for XQueryModule objects. This will make MI3 and MI4 look different (SEI Maintainability Index 3 and 4).    
+- Compute LoC and comment LoC metrics for XQueryFunction objects.    
 
 <a name="ReleaseNotes"></a>
 # Extension versions Release Notes
@@ -209,6 +210,8 @@ Following distributions are computed and set for XQuery_Module objects:
 * Size Distribution   (<metric id="65105")
 * Coupling Distribution (<metric id="65350")
 * Cyclomatic Complexity Distribution (<metric id="65501")
+
+Correct bookmark for XQueryModule. As a result, previous known issue has been cleared. As a result, source code is now correctly displayed in source code viewer (F11 in Enlighten).
 
 ## Version 2.0.1
 * Added COST_CONFIG data package (.pck) for XQuery technology.    
