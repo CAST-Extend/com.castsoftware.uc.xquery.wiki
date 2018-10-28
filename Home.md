@@ -218,3 +218,9 @@ Correct bookmark for XQueryModule. As a result, previous known issue has been cl
 
 ## Version 2.0.2
 * Clean the code and enhance the logging.    
+
+## Version 2.0.3
+* Fixed an issue reported as an Internal Error on some source files (line 120):     
+`UnboundLocalError: local variable 'param' referenced before assignment   `     
+As a consequence, with the new version, the number of violations StrongTypingInFunctionDeclarationCheck will increase (Warnings of 2.0.2 are transformed in violations).     
+  
