@@ -5,8 +5,8 @@ The extension is published under GNU LGPL v3 open source license
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
 - [XQuery versions compatibility](#compatibility)
-- [CAST AIP versions compatibility](#aIPcompatibility)
-- [Supported DBMS servers](#supportedDBMS)
+- [CAST AIP versions compatibility](#aipcompatibility)
+- [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
 - [Operation instructions](#operation)
    - [Source preparation and analysis configuration instructions](#preparation)
@@ -18,9 +18,9 @@ The extension is published under GNU LGPL v3 open source license
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
    - [List of quality rules - per technical criteria](#rulespertc)
-- [Known issues](#knownIssues)
+- [Known issues](#knownissues)
 - [Limitations and potential enhancements](#limitations)
-- [Release Notes](#releaseNotes)
+- [Release Notes](#releasenotes)
 
 <a name="introduction"></a>
 # Introduction 
@@ -45,13 +45,13 @@ This extension is compatible with following versions of XQuery :
 | XQuery 3.0          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 | XQuery 3.1          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
-<a name="aIPcompatibility"></a>
+<a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.2.12, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
-<a name="supportedDBMS"></a>
+<a name="supporteddbms"></a>
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
@@ -167,7 +167,7 @@ They are contributing to 2 different Technical Criteria as follow:
 | 2106004     | XQuery: XQueryVersionCheck                                                                    |
 
 
-<a name="knownIssues"></a>
+<a name="knownissues"></a>
 # Known issues
 
 - invalid bookmark for QR XQuery: XQueryVersionCheck, in Dashboard violation viewer. Only first character is highlighted in red. This occur when the violation is due to missing version declaration. Invalid version have a correct bookmark.
@@ -186,7 +186,7 @@ They are contributing to 2 different Technical Criteria as follow:
 - Compute metric.BodyCommentLinesCount for XQueryModule objects. This will make MI3 and MI4 look different (SEI Maintainability Index 3 and 4).    
 - Compute LoC and comment LoC metrics for XQueryFunction objects.    
 
-<a name="releaseNotes"></a>
+<a name="releasenotes"></a>
 # Extension versions Release Notes
 
 ## Version 1.0.4
