@@ -5,22 +5,22 @@ The extension is published under GNU LGPL v3 open source license
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
 - [XQuery versions compatibility](#compatibility)
-- [CAST AIP versions compatibility](#AIPcompatibility)
-- [Supported DBMS servers](#SupportedDBMS)
-- [Configuration instructions](#Configuration)
-- [Operation instructions](#Operation)
+- [CAST AIP versions compatibility](#aIPcompatibility)
+- [Supported DBMS servers](#supportedDBMS)
+- [Configuration instructions](#configuration)
+- [Operation instructions](#operation)
    - [Source preparation and analysis configuration instructions](#preparation)
-   - [Analysis processing](#Analysis)
-   - [Checks to be performed upon analysis](#Checks)
+   - [Analysis processing](#analysis)
+   - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
    - [List of quality rules - per technical criteria](#rulespertc)
-- [Known issues](#KnownIssues)
-- [Limitations and potential enhancements](#Limitations)
-- [Release Notes](#ReleaseNotes)
+- [Known issues](#knownIssues)
+- [Limitations and potential enhancements](#limitations)
+- [Release Notes](#releaseNotes)
 
 <a name="introduction"></a>
 # Introduction 
@@ -45,13 +45,13 @@ This extension is compatible with following versions of XQuery :
 | XQuery 3.0          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 | XQuery 3.1          |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
-<a name="AIPcompatibility"></a>
+<a name="aIPcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.2.12, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
-<a name="SupportedDBMS"></a>
+<a name="supportedDBMS"></a>
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
@@ -60,7 +60,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
-<a name="Configuration"></a>
+<a name="configuration"></a>
 # Configuration instructions
 
 Once registered, this extension is integrated to the normal process of a Universal analysis.
@@ -74,7 +74,7 @@ Since it does not bring its own discoverer, AIA need to **add manually a new Ana
 If installed on a fresh triplet, a unique **Import Assessment Model** is sufficient (AIP 8.2.x).        
 For AIP 8.3.x, this is no more required.
 
-<a name="Operation"></a>
+<a name="operation"></a>
 # Operation instructions
 
 <a name="preparation"></a>
@@ -82,7 +82,7 @@ For AIP 8.3.x, this is no more required.
 none.        
 XQuery files will be analyzed where there live.
 
-<a name="Analysis"></a>
+<a name="analysis"></a>
 ## Analysis processing
 
 Analysis will be conducted as follow:       
@@ -91,7 +91,7 @@ Analysis will be conducted as follow:
 * At snapshot time, the framework will compute XQuery quality rules for these object types.       
   * This task writes records in mytriplet_local.dss_history table, important to check in case of issue.       
 
-<a name="Checks"></a>
+<a name="checks"></a>
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
@@ -167,12 +167,12 @@ They are contributing to 2 different Technical Criteria as follow:
 | 2106004     | XQuery: XQueryVersionCheck                                                                    |
 
 
-<a name="KnownIssues"></a>
+<a name="knownIssues"></a>
 # Known issues
 
 - invalid bookmark for QR XQuery: XQueryVersionCheck, in Dashboard violation viewer. Only first character is highlighted in red. This occur when the violation is due to missing version declaration. Invalid version have a correct bookmark.
 
-<a name="Limitations"></a>
+<a name="limitations"></a>
 # Limitations and potential enhancements
 
 - Better differentiation between info and debug log messages.
@@ -186,7 +186,7 @@ They are contributing to 2 different Technical Criteria as follow:
 - Compute metric.BodyCommentLinesCount for XQueryModule objects. This will make MI3 and MI4 look different (SEI Maintainability Index 3 and 4).    
 - Compute LoC and comment LoC metrics for XQueryFunction objects.    
 
-<a name="ReleaseNotes"></a>
+<a name="releaseNotes"></a>
 # Extension versions Release Notes
 
 ## Version 1.0.4
