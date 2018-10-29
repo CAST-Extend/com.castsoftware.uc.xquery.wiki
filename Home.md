@@ -226,9 +226,9 @@ As a consequence, with the new version, the number of violations StrongTypingInF
 
 ## Version 2.1.0
 * Exclusions for QR StrongTypingInModuleVariableCheck: variables with following name should not be reported as violations:    
-** $automator    
-** $context    
-** $Ordercontext    
-** $outboundMessage    
-** $log    
+  * $automator    
+  * $context    
+  * $Ordercontext    
+  * $outboundMessage    
+  * $log    
   
