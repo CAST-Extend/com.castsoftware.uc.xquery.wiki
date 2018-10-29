@@ -223,4 +223,12 @@ Correct bookmark for XQueryModule. As a result, previous known issue has been cl
 * Fixed an issue reported as an Internal Error on some source files (line 120):     
 `UnboundLocalError: local variable 'param' referenced before assignment   `     
 As a consequence, with the new version, the number of violations StrongTypingInFunctionDeclarationCheck will increase (Warnings of 2.0.2 are transformed in violations).     
+
+## Version 2.1.0
+* Exclusions for QR StrongTypingInModuleVariableCheck: variables with following name should not be reported as violations:    
+** $automator    
+** $context    
+** $Ordercontext    
+** $outboundMessage    
+** $log    
   
